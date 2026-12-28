@@ -1,0 +1,17 @@
+{
+  "name": "stayapi-zapier",
+  "version": "1.0.0",
+  "description": "Zapier integration for StayAPI: find hotels, get room rates and reviews, and trigger on new reviews",
+  "license": "MIT",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "zapier-platform-core": "19.3.0"
+  },
+  "devDependencies": {
+    "nock": "^14.0.0"
+  }
+}
